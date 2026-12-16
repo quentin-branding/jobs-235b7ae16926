@@ -99,13 +99,6 @@
    "note": "Lien retour obligatoire (pied de page)"
   },
   {
-   "id": "pentagram",
-   "name": "Pentagram",
-   "type": "none",
-   "star": true,
-   "reason": "Page carrières chargée par JavaScript, aucun flux public trouvé"
-  },
-  {
    "id": "mother",
    "name": "Mother Design",
    "type": "none",
@@ -120,34 +113,6 @@
    "reason": "Pas d'offres publiées, seulement talent@wolffolins.com"
   },
   {
-   "id": "fiasco",
-   "name": "Fiasco",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières ni flux trouvés"
-  },
-  {
-   "id": "order",
-   "name": "Order",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières ni flux trouvés"
-  },
-  {
-   "id": "carrenoir",
-   "name": "Carré Noir",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières ni flux trouvés"
-  },
-  {
-   "id": "collins",
-   "name": "Collins",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières ni flux trouvés (wearecollins.com)"
-  },
-  {
    "id": "toogallus",
    "name": "TooGallus",
    "type": "none",
@@ -155,158 +120,11 @@
    "reason": "Le site renvoie vers Instagram, pas de page carrières"
   },
   {
-   "id": "wedge",
-   "name": "Wedge",
-   "type": "none",
-   "star": true,
-   "reason": "Site chargé par JavaScript: aucune liste d'offres lisible"
-  },
-  {
-   "id": "motto",
-   "name": "Motto",
-   "type": "none",
-   "star": true,
-   "reason": "Site chargé par JavaScript: aucune liste d'offres lisible"
-  },
-  {
-   "id": "bruno",
-   "name": "Bruno",
-   "type": "none",
-   "star": true,
-   "reason": "Site chargé par JavaScript: aucune liste d'offres lisible"
-  },
-  {
-   "id": "auge-design",
-   "name": "Auge Design",
-   "type": "none",
-   "star": true,
-   "reason": "Site chargé par JavaScript: aucune liste d'offres lisible"
-  },
-  {
-   "id": "verve",
-   "name": "Verve",
-   "type": "none",
-   "star": true,
-   "reason": "Site chargé par JavaScript: aucune liste d'offres lisible"
-  },
-  {
-   "id": "seen",
-   "name": "SEEN",
-   "type": "none",
-   "star": true,
-   "reason": "Site chargé par JavaScript: aucune liste d'offres lisible"
-  },
-  {
-   "id": "dragon-rouge",
-   "name": "Dragon Rouge",
-   "type": "none",
-   "star": true,
-   "reason": "Liste « Open positions » chargée par JavaScript"
-  },
-  {
-   "id": "brand-appart",
-   "name": "Brand Appart",
-   "type": "none",
-   "star": true,
-   "reason": "Liste des offres chargée par JavaScript"
-  },
-  {
    "id": "studio-beaucoup",
    "name": "Studio Beaucoup",
    "type": "none",
    "star": true,
    "reason": "Candidature spontanée uniquement, aucune offre publiée"
-  },
-  {
-   "id": "elmwood",
-   "name": "Elmwood",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "futurebrand",
-   "name": "FutureBrand",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "graphéine",
-   "name": "Graphéine",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "hula-hoop",
-   "name": "Hula Hoop",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "this-away",
-   "name": "This Away",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "retrofutur",
-   "name": "Retrofutur",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "4uatre",
-   "name": "4uatre",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "lonsdale",
-   "name": "Lonsdale",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "saguez",
-   "name": "Saguez",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "the-workshop",
-   "name": "The Workshop",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "hervé-paris",
-   "name": "Hervé Paris",
-   "type": "none",
-   "star": true,
-   "reason": "Aucune page carrières lisible"
-  },
-  {
-   "id": "troa",
-   "name": "Troa",
-   "type": "none",
-   "star": true,
-   "reason": "Site inaccessible depuis ce test"
-  },
-  {
-   "id": "treize-gramme",
-   "name": "Treize Gramme",
-   "type": "none",
-   "star": true,
-   "reason": "Site introuvable"
   },
   {
    "id": "r-ga",
@@ -321,6 +139,27 @@
    "type": "none",
    "star": true,
    "reason": "Pas de liste d'offres lisible (page carrières générale)"
+  },
+  {
+   "id": "wedge",
+   "name": "Wedge",
+   "type": "none",
+   "star": true,
+   "reason": "Domaine officiel non trouvé (le site deviné est un domaine parqué)"
+  },
+  {
+   "id": "verve",
+   "name": "Verve",
+   "type": "none",
+   "star": true,
+   "reason": "Domaine officiel non trouvé (le site deviné est un domaine parqué)"
+  },
+  {
+   "id": "troa",
+   "name": "Troa",
+   "type": "none",
+   "star": true,
+   "reason": "Site inaccessible depuis ce test"
   }
  ]
 }

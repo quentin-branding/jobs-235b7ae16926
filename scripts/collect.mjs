@@ -5,15 +5,15 @@ import { greenhouse, teamtailor, lever, ashby, workable, recruitee, auto } from 
 import { html } from './adapters/html.mjs';
 import * as boards from './adapters/boards.mjs';
 import { keep, level, contract, excludedLocation } from './lib/filter.mjs';
-import { hash, norm } from './lib/util.mjs';
+import { hash, norm, closeBrowser } from './lib/util.mjs';
 
 const JOBS = 'site/data/jobs.json', HEALTH = 'site/data/health.json';
 const read = (f, d) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : d);
 const { sources } = JSON.parse(readFileSync('sources.json', 'utf8'));
 // Studios ajoutés à la main dans studios.txt (« Nom | URL »)
 for (const line of readFileSync('studios.txt', 'utf8').split('\n')) {
-  const [name, url, kind] = line.split('|').map(x => x.trim());
-  if (name && url && !name.startsWith('#')) sources.push({ id: 'x-' + name.toLowerCase().replace(/\W+/g, '-'), name, type: 'auto', url, star: kind !== 'autre' });
+  const [name, url, kind] = line.split('|').map(x => x.trim()); // 3e colonne: autre et/ou js (site chargé par JavaScript)
+  if (name && url && !name.startsWith('#')) sources.push({ id: 'x-' + name.toLowerCase().replace(/\W+/g, '-'), name, type: 'auto', url, star: !/autre/.test(kind), render: /js/.test(kind) });
 }
 const prevJobs = read(JOBS, { jobs: [] }).jobs, prevHealth = read(HEALTH, { sources: {} }).sources;
 const MAX_AGE_DAYS = 90; // les offres plus vieilles disparaissent
@@ -73,6 +73,7 @@ jobs.sort((a, b) => b.star - a.star || b.firstSeen.localeCompare(a.firstSeen));
 
 writeFileSync(JOBS, JSON.stringify({ updated: now.toISOString(), jobs }, null, 1));
 writeFileSync(HEALTH, JSON.stringify({ updated: now.toISOString(), sources: health }, null, 1));
+await closeBrowser();
 const bad = Object.values(health).filter(h => h.status === 'error');
 console.log(`${jobs.length} offres, ${bad.length} sources en erreur`);
 for (const [id, h] of Object.entries(health)) console.log(id.padEnd(13), (h.status || '?').padEnd(11), `fetched=${h.fetched ?? '-'} kept=${h.kept ?? '-'}`, h.error || '');

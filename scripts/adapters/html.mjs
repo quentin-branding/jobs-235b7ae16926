@@ -4,7 +4,7 @@ const CITIES = ['new york', 'los angeles', 'san francisco', 'london', 'paris', '
 const human = s => s.replace(/^\d+-/, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 
 export async function html(s) {
-  const page = await get(s.url);
+  const page = await get(s.url, false, s.render);
   const out = new Map();
   for (const m of page.matchAll(/<a\s[^>]*href="([^"#?]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
     const url = new URL(m[1], s.url);

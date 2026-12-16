@@ -12,6 +12,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - name: Navigateur automatisé (sites JavaScript)
+        run: npm i --no-save playwright && npx playwright install --with-deps chromium
       - run: node scripts/collect.mjs
       - name: Sauvegarder les données (historique des dates)
         run: |

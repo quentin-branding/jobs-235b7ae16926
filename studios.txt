@@ -23,3 +23,28 @@ Instrument | https://www.instrument.com/careers/ | autre
 
 # --- Ma liste ---
 Clay | https://apply.workable.com/clayglobal/
+
+# --- Sites chargés par JavaScript (3e colonne: js = lus avec un navigateur automatisé) ---
+Pentagram | https://www.pentagram.com/careers | js
+Motto | https://wearemotto.com/careers | js
+Bruno | https://bruno.co | js
+Dragon Rouge | https://www.dragonrouge.com/talent | js
+Brand Appart | https://www.brandappart.com/join-us | js
+Seenk | https://seenk.com | js
+Treize Gramme | https://13g.fr | js
+Auge Design | https://auge-design.com | js
+Elmwood | https://elmwood.com | js
+FutureBrand | https://www.futurebrand.com | js
+Graphéine | https://grapheine.com | js
+Hula Hoop | https://www.hulahoop.fr | js
+This Away | https://thisaway.co | js
+Retrofutur | https://retrofutur.fr | js
+4uatre | https://4uatre.fr | js
+Lonsdale | https://www.lonsdale.fr | js
+Saguez | https://saguez.com | js
+The Workshop | https://theworkshop.agency | js
+Hervé Paris | https://www.herveparis.fr | js
+Fiasco | https://fiasco.design | js
+Order | https://order.design | js
+Carré Noir | https://www.carrenoir.com | js
+Collins | https://wearecollins.com | js
