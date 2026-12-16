@@ -64,7 +64,7 @@ for (const s of sources) {
 // Dédoublonnage (sources listées dans l'ordre: studios d'abord, boards ensuite)
 const seen = new Set(), jobs = [];
 for (const j of candidates) {
-  if ((now - new Date(j.posted || j.firstSeen)) / 864e5 > MAX_AGE_DAYS) continue;
+  if ((now - new Date(j.posted || j.firstSeen)) / 864e5 > MAX_AGE_DAYS || excludedLocation(j.location)) continue; // s'applique aussi aux offres conservées
   const k = [norm(j.company), norm(j.title), norm(j.location.split(/[,·]/)[0])].join('|');
   if (seen.has(j.id) || seen.has(k)) continue;
   seen.add(j.id); seen.add(k); jobs.push(j);
