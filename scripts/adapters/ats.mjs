@@ -42,7 +42,7 @@ export async function auto(s) {
 
 // Site sur mesure (type Koto): on cherche le dossier qui contient le plus de liens « offre » (/careers/xxx, /jobs/xxx…)
 async function autoHtml(url, page) {
-  const JOBISH = /career|job|join|opening|position|role|vacanc|work-with|recrut|carri/i;
+  const JOBISH = /career|job|join|opening|position|role|vacanc|work-with|recrut|carri|rejoin|talent|offre/i;
   const groups = {};
   for (const m of page.matchAll(/<a\s[^>]*href="([^"#?]+)"/g)) {
     let u; try { u = new URL(m[1], url); } catch { continue; }

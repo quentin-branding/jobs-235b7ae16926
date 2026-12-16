@@ -6,17 +6,20 @@
 # Monotype | https://boards.greenhouse.io/monotype
 
 # --- Élargissement (vérifiés: la page carrières est lisible) ---
-Interbrand | https://www.interbrand.com/careers | autre
-Prophet | https://boards.greenhouse.io/prophet | autre
+Interbrand | https://www.interbrand.com/careers
+Prophet | https://boards.greenhouse.io/prophet
 IDEO | https://boards.greenhouse.io/ideo | autre
 Code and Theory | https://boards.greenhouse.io/codeandtheory | autre
 Made Thought | https://boards.greenhouse.io/madethought | autre
 Sid Lee | https://boards.greenhouse.io/sidlee | autre
 Metalab | https://www.metalab.com/careers | autre
-Meta Design | https://www.metadesign.com/careers | autre
+Meta Design | https://www.metadesign.com/careers
 Basic Agency | https://www.basicagency.com/careers | autre
 Anagrama | https://www.anagrama.com/careers | autre
 Brandpie | https://brandpie.teamtailor.com | autre
 Kontrapunkt | https://kontrapunkt.com/careers/ | autre
 Lg2 | https://lg2.recruitee.com | autre
 Instrument | https://www.instrument.com/careers/ | autre
+
+# --- Ma liste ---
+Clay | https://apply.workable.com/clayglobal/
