@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-16T10:05:40.554Z",
+ "updated": "2026-12-16T10:27:57.229Z",
  "jobs": [
+  {
+   "id": "15a3a461c3ee",
+   "source": "x-clay",
+   "star": true,
+   "company": "Clay",
+   "title": "Middle Brand Designer",
+   "location": "Belgrade, Serbia",
+   "contract": "CDI",
+   "level": "Midweight",
+   "url": "https://apply.workable.com/j/EB140EDEF4",
+   "posted": "2026-10-12T00:00:00.000Z",
+   "firstSeen": "2026-12-16T10:27:57.229Z"
+  },
   {
    "id": "4d52fe6111ca",
    "source": "landor",
@@ -182,6 +195,19 @@
    "url": "https://raggededge.com/join/design-director",
    "posted": "",
    "firstSeen": "2026-12-13T09:12:54.443Z"
+  },
+  {
+   "id": "d36e1b43f4a0",
+   "source": "iyc",
+   "star": false,
+   "company": "Dorling Kindersley",
+   "title": "Designer - DK+",
+   "location": "London [Hybrid]",
+   "contract": "CDI",
+   "level": "Junior",
+   "url": "https://www.ifyoucouldjobs.com/jobs/2547011762",
+   "posted": "",
+   "firstSeen": "2026-12-16T10:27:57.229Z"
   },
   {
    "id": "eb4f8a6efb42",

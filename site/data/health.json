@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:05:40.554Z",
+ "updated": "2026-12-16T10:27:57.229Z",
  "sources": {
   "landor": {
    "name": "Landor",
@@ -8,11 +8,11 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 70,
-   "ms": 412,
-   "kept": 5
+   "ms": 323,
+   "kept": 7
   },
   "howhow": {
    "name": "How&How",
@@ -21,10 +21,10 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 6,
-   "ms": 328,
+   "ms": 337,
    "kept": 0
   },
   "koto": {
@@ -34,11 +34,11 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 24,
-   "ms": 368,
-   "kept": 4
+   "ms": 313,
+   "kept": 5
   },
   "dixonbaxi": {
    "name": "DixonBaxi",
@@ -47,10 +47,10 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 2,
-   "ms": 269,
+   "ms": 231,
    "kept": 1
   },
   "further": {
@@ -60,10 +60,10 @@
    "note": "Design Studio redirige vers cette même page (groupe Further)",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 7,
-   "ms": 280,
+   "ms": 293,
    "kept": 2
   },
   "raggededge": {
@@ -73,10 +73,10 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 11,
-   "ms": 324,
+   "ms": 518,
    "kept": 2
   },
   "portorocha": {
@@ -86,8 +86,8 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 3,
    "ms": 282,
    "kept": 0
@@ -99,10 +99,10 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 2,
-   "ms": 268,
+   "ms": 318,
    "kept": 0
   },
   "iyc": {
@@ -112,11 +112,11 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
-   "fetched": 63,
-   "ms": 373,
-   "kept": 12
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
+   "fetched": 64,
+   "ms": 812,
+   "kept": 13
   },
   "creativeboom": {
    "name": "Creative Boom",
@@ -125,11 +125,11 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 20,
-   "ms": 327,
-   "kept": 6
+   "ms": 540,
+   "kept": 9
   },
   "remotive": {
    "name": "Remotive",
@@ -151,10 +151,10 @@
    "note": "",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 48,
-   "ms": 332,
+   "ms": 407,
    "kept": 1
   },
   "remoteok": {
@@ -164,10 +164,10 @@
    "note": "Lien retour obligatoire (pied de page)",
    "status": "ok",
    "error": "",
-   "lastFetch": "2026-12-16T09:12:54.443Z",
-   "lastOk": "2026-12-16T09:12:54.443Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
    "fetched": 100,
-   "ms": 968,
+   "ms": 840,
    "kept": 1
   },
   "pentagram": {
@@ -234,6 +234,198 @@
    "status": "unsupported",
    "error": "Le site renvoie vers Instagram, pas de page carrières"
   },
+  "wedge": {
+   "name": "Wedge",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Site chargé par JavaScript: aucune liste d'offres lisible"
+  },
+  "motto": {
+   "name": "Motto",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Site chargé par JavaScript: aucune liste d'offres lisible"
+  },
+  "bruno": {
+   "name": "Bruno",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Site chargé par JavaScript: aucune liste d'offres lisible"
+  },
+  "auge-design": {
+   "name": "Auge Design",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Site chargé par JavaScript: aucune liste d'offres lisible"
+  },
+  "verve": {
+   "name": "Verve",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Site chargé par JavaScript: aucune liste d'offres lisible"
+  },
+  "seen": {
+   "name": "SEEN",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Site chargé par JavaScript: aucune liste d'offres lisible"
+  },
+  "dragon-rouge": {
+   "name": "Dragon Rouge",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Liste « Open positions » chargée par JavaScript"
+  },
+  "brand-appart": {
+   "name": "Brand Appart",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Liste des offres chargée par JavaScript"
+  },
+  "studio-beaucoup": {
+   "name": "Studio Beaucoup",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Candidature spontanée uniquement, aucune offre publiée"
+  },
+  "elmwood": {
+   "name": "Elmwood",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "futurebrand": {
+   "name": "FutureBrand",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "graphéine": {
+   "name": "Graphéine",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "hula-hoop": {
+   "name": "Hula Hoop",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "this-away": {
+   "name": "This Away",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "retrofutur": {
+   "name": "Retrofutur",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "4uatre": {
+   "name": "4uatre",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "lonsdale": {
+   "name": "Lonsdale",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "saguez": {
+   "name": "Saguez",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "the-workshop": {
+   "name": "The Workshop",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "hervé-paris": {
+   "name": "Hervé Paris",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières lisible"
+  },
+  "troa": {
+   "name": "Troa",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Site inaccessible depuis ce test"
+  },
+  "treize-gramme": {
+   "name": "Treize Gramme",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Site introuvable"
+  },
+  "r-ga": {
+   "name": "R/GA",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Pas de liste d'offres lisible (page carrières générale)"
+  },
+  "dentsu": {
+   "name": "Dentsu",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Pas de liste d'offres lisible (page carrières générale)"
+  },
   "x-interbrand": {
    "name": "Interbrand",
    "type": "auto",
@@ -245,7 +437,7 @@
    "lastOk": "2026-12-16T10:05:40.554Z",
    "fetched": 15,
    "ms": 1067,
-   "kept": 1
+   "kept": 0
   },
   "x-prophet": {
    "name": "Prophet",
@@ -280,7 +472,7 @@
    "note": "",
    "status": "error",
    "error": "HTTP 429",
-   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
    "kept": 0
   },
   "x-made-thought": {
@@ -320,7 +512,7 @@
    "lastOk": "2026-12-16T10:05:40.554Z",
    "fetched": 3,
    "ms": 772,
-   "kept": 1
+   "kept": 0
   },
   "x-meta-design": {
    "name": "Meta Design",
@@ -346,7 +538,7 @@
    "lastOk": "2026-12-16T10:05:40.554Z",
    "fetched": 190,
    "ms": 779,
-   "kept": 4
+   "kept": 2
   },
   "x-anagrama": {
    "name": "Anagrama",
@@ -398,7 +590,7 @@
    "lastOk": "2026-12-16T10:05:40.554Z",
    "fetched": 32,
    "ms": 1562,
-   "kept": 1
+   "kept": 0
   },
   "x-instrument": {
    "name": "Instrument",
@@ -412,6 +604,19 @@
    "fetched": 2,
    "ms": 1380,
    "kept": 0
+  },
+  "x-clay": {
+   "name": "Clay",
+   "type": "auto",
+   "star": true,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:27:57.229Z",
+   "lastOk": "2026-12-16T10:27:57.229Z",
+   "fetched": 3,
+   "ms": 590,
+   "kept": 1
   }
  }
 }
