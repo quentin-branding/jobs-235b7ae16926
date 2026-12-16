@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:38:30.729Z",
+ "updated": "2026-12-16T09:39:51.228Z",
  "jobs": [
   {
    "id": "4d52fe6111ca",
@@ -54,45 +54,6 @@
    "firstSeen": "2026-12-13T09:12:54.443Z"
   },
   {
-   "id": "0e19989d1895",
-   "source": "landor",
-   "star": true,
-   "company": "Landor",
-   "title": "Design Director (Branding & Packaging)",
-   "location": "Mumbai",
-   "contract": "Non précisé",
-   "level": "Design Director",
-   "url": "https://job-boards.greenhouse.io/landor/jobs/7653232",
-   "posted": "2026-02-26T05:01:11.000Z",
-   "firstSeen": "2026-12-13T09:12:54.443Z"
-  },
-  {
-   "id": "ba21e4ec0d1c",
-   "source": "landor",
-   "star": true,
-   "company": "Landor",
-   "title": "Design Director Corporate Branding",
-   "location": "Hamburg",
-   "contract": "Non précisé",
-   "level": "Design Director",
-   "url": "https://job-boards.greenhouse.io/landor/jobs/7849957",
-   "posted": "2026-04-24T08:18:33.000Z",
-   "firstSeen": "2026-12-13T09:12:54.443Z"
-  },
-  {
-   "id": "59e0f0b5e6f6",
-   "source": "landor",
-   "star": true,
-   "company": "Landor",
-   "title": "Design Director (Packaging)",
-   "location": "Paris",
-   "contract": "Non précisé",
-   "level": "Design Director",
-   "url": "https://job-boards.greenhouse.io/landor/jobs/8088153",
-   "posted": "2026-07-27T10:48:42.000Z",
-   "firstSeen": "2026-12-13T09:12:54.443Z"
-  },
-  {
    "id": "642b0f7b96bb",
    "source": "landor",
    "star": true,
@@ -103,19 +64,6 @@
    "level": "Non précisé",
    "url": "https://job-boards.greenhouse.io/landor/jobs/8473264",
    "posted": "2026-12-10T14:55:01.000Z",
-   "firstSeen": "2026-12-13T09:12:54.443Z"
-  },
-  {
-   "id": "e11ba3c37e1e",
-   "source": "landor",
-   "star": true,
-   "company": "Landor",
-   "title": "Designer (Mid-Weight)",
-   "location": "Mumbai",
-   "contract": "Non précisé",
-   "level": "Midweight",
-   "url": "https://job-boards.greenhouse.io/landor/jobs/8034882",
-   "posted": "2026-06-29T05:59:17.000Z",
    "firstSeen": "2026-12-13T09:12:54.443Z"
   },
   {

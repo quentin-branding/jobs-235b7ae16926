@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { greenhouse, teamtailor, lever, ashby, auto } from './adapters/ats.mjs';
 import { html } from './adapters/html.mjs';
 import * as boards from './adapters/boards.mjs';
-import { keep, level, contract } from './lib/filter.mjs';
+import { keep, level, contract, excludedLocation } from './lib/filter.mjs';
 import { hash, norm } from './lib/util.mjs';
 
 const JOBS = 'site/data/jobs.json', HEALTH = 'site/data/health.json';
@@ -16,6 +16,7 @@ for (const line of readFileSync('studios.txt', 'utf8').split('\n')) {
   if (name && url && !name.startsWith('#')) sources.push({ id: 'x-' + name.toLowerCase().replace(/\W+/g, '-'), name, type: 'auto', url, star: true });
 }
 const prevJobs = read(JOBS, { jobs: [] }).jobs, prevHealth = read(HEALTH, { sources: {} }).sources;
+const MAX_AGE_DAYS = 90; // les offres plus vieilles disparaissent
 const firstRun = !existsSync(JOBS), now = new Date();
 
 const fetchers = {
@@ -46,7 +47,7 @@ for (const s of sources) {
   if (s.type === 'none') continue;
   if (fresh.has(s.id)) {
     for (const r of fresh.get(s.id)) {
-      if (!keep(r)) continue;
+      if (!keep(r) || excludedLocation(r.location)) continue;
       const url = r.url.split('?')[0], id = hash(url), old = prevById.get(id);
       const posted = r.posted && !isNaN(new Date(r.posted)) ? new Date(r.posted).toISOString() : '';
       candidates.push({
@@ -63,6 +64,7 @@ for (const s of sources) {
 // Dédoublonnage (sources listées dans l'ordre: studios d'abord, boards ensuite)
 const seen = new Set(), jobs = [];
 for (const j of candidates) {
+  if ((now - new Date(j.posted || j.firstSeen)) / 864e5 > MAX_AGE_DAYS) continue;
   const k = [norm(j.company), norm(j.title), norm(j.location.split(/[,·]/)[0])].join('|');
   if (seen.has(j.id) || seen.has(k)) continue;
   seen.add(j.id); seen.add(k); jobs.push(j);

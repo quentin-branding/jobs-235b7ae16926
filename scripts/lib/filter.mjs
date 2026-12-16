@@ -26,3 +26,7 @@ export function contract(...texts) {
   if (/full[- _]?time|cdi|permanent/i.test(t)) return 'CDI';
   return 'Non précisé';
 }
+
+// === Zones exclues (lieux) ===
+const ASIA = /\b(asia|apac|india|mumbai|delhi|bangalore|bengaluru|hyderabad|pune|chennai|china|shanghai|beijing|shenzhen|guangzhou|hong kong|taiwan|taipei|japan|tokyo|osaka|korea|seoul|singapore|vietnam|saigon|ho chi minh|hanoi|thailand|bangkok|malaysia|kuala lumpur|indonesia|jakarta|bali|philippines|manila|pakistan|bangladesh|sri lanka|nepal)\b/i;
+export const excludedLocation = loc => ASIA.test(loc || '');
