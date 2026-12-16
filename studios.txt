@@ -1,5 +1,22 @@
 # Studios à surveiller en plus de sources.json. Une ligne = un studio:
 #   Nom | adresse de la page carrières
 # Reconnus automatiquement: Greenhouse, Lever, Ashby, Teamtailor, et les sites sur mesure dont la liste d offres est dans le HTML (type Koto).
+# Ajouter | autre en 3e colonne pour le ranger dans « Autres sources » au lieu de « Mes studios ».
 # Exemple (retirer le #):
 # Monotype | https://boards.greenhouse.io/monotype
+
+# --- Élargissement (vérifiés: la page carrières est lisible) ---
+Interbrand | https://www.interbrand.com/careers | autre
+Prophet | https://boards.greenhouse.io/prophet | autre
+IDEO | https://boards.greenhouse.io/ideo | autre
+Code and Theory | https://boards.greenhouse.io/codeandtheory | autre
+Made Thought | https://boards.greenhouse.io/madethought | autre
+Sid Lee | https://boards.greenhouse.io/sidlee | autre
+Metalab | https://www.metalab.com/careers | autre
+Meta Design | https://www.metadesign.com/careers | autre
+Basic Agency | https://www.basicagency.com/careers | autre
+Anagrama | https://www.anagrama.com/careers | autre
+Brandpie | https://brandpie.teamtailor.com | autre
+Kontrapunkt | https://kontrapunkt.com/careers/ | autre
+Lg2 | https://lg2.recruitee.com | autre
+Instrument | https://www.instrument.com/careers/ | autre

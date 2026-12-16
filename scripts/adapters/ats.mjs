@@ -33,6 +33,8 @@ export async function auto(s) {
     [lever, /jobs\.lever\.co\/([\w-]+)/i, 'slug'],
     [ashby, /jobs\.ashbyhq\.com\/([\w-]+)/i, 'slug'],
     [teamtailor, /([\w-]+)\.teamtailor\.com/i, 'slug'],
+    [workable, /apply\.workable\.com\/([\w-]+)/i, 'slug'],
+    [recruitee, /([\w-]+)\.recruitee\.com/i, 'slug'],
   ].map(([fn, re, key]) => [fn, text.match(re)?.[1], key]).find(x => x[1] && !['embed', 'jobs'].includes(x[1]));
   if (!found) return autoHtml(s.url, text);
   return found[0]({ [found[2]]: found[1] });
@@ -51,4 +53,14 @@ async function autoHtml(url, page) {
   const best = Object.entries(groups).sort((a, b) => b[1].size - a[1].size)[0];
   if (!best) throw new Error('page non reconnue: ni système de recrutement connu, ni liste d\'offres dans le HTML (site chargé par JavaScript ?)');
   return html({ url, hrefPrefix: best[0] });
+}
+
+export async function workable(s) {
+  const d = await get(`https://apply.workable.com/api/v1/widget/accounts/${s.slug}`, true);
+  return (d.jobs || []).map(j => ({ title: j.title, location: [j.city, j.country].filter(Boolean).join(', '), url: j.url || j.shortlink, posted: j.published_on, contractText: j.employment_type || '' }));
+}
+
+export async function recruitee(s) {
+  const d = await get(`https://${s.slug}.recruitee.com/api/offers/`, true);
+  return (d.offers || []).map(j => ({ title: j.title, location: [j.city, j.country].filter(Boolean).join(', '), url: j.careers_url, posted: j.published_at, contractText: j.employment_type_code || '' }));
 }

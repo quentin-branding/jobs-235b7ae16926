@@ -1,7 +1,7 @@
 // Collecte toutes les sources, filtre, dédoublonne, retire les offres disparues.
 // Sortie: site/data/jobs.json (offres) et site/data/health.json (santé des sources)
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { greenhouse, teamtailor, lever, ashby, auto } from './adapters/ats.mjs';
+import { greenhouse, teamtailor, lever, ashby, workable, recruitee, auto } from './adapters/ats.mjs';
 import { html } from './adapters/html.mjs';
 import * as boards from './adapters/boards.mjs';
 import { keep, level, contract, excludedLocation } from './lib/filter.mjs';
@@ -12,15 +12,15 @@ const read = (f, d) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : d)
 const { sources } = JSON.parse(readFileSync('sources.json', 'utf8'));
 // Studios ajoutés à la main dans studios.txt (« Nom | URL »)
 for (const line of readFileSync('studios.txt', 'utf8').split('\n')) {
-  const [name, url] = line.split('|').map(x => x.trim());
-  if (name && url && !name.startsWith('#')) sources.push({ id: 'x-' + name.toLowerCase().replace(/\W+/g, '-'), name, type: 'auto', url, star: true });
+  const [name, url, kind] = line.split('|').map(x => x.trim());
+  if (name && url && !name.startsWith('#')) sources.push({ id: 'x-' + name.toLowerCase().replace(/\W+/g, '-'), name, type: 'auto', url, star: kind !== 'autre' });
 }
 const prevJobs = read(JOBS, { jobs: [] }).jobs, prevHealth = read(HEALTH, { sources: {} }).sources;
 const MAX_AGE_DAYS = 90; // les offres plus vieilles disparaissent
 const firstRun = !existsSync(JOBS), now = new Date();
 
 const fetchers = {
-  greenhouse, teamtailor, lever, ashby, auto, html,
+  greenhouse, teamtailor, lever, ashby, workable, recruitee, auto, html,
   board: s => boards[s.adapter](s),
 };
 
