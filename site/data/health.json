@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:39:51.228Z",
+ "updated": "2026-12-16T09:40:17.139Z",
  "sources": {
   "landor": {
    "name": "Landor",
@@ -12,7 +12,7 @@
    "lastOk": "2026-12-16T09:12:54.443Z",
    "fetched": 70,
    "ms": 412,
-   "kept": 11
+   "kept": 7
   },
   "howhow": {
    "name": "How&How",
