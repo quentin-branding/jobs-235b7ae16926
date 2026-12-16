@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:40:17.139Z",
+ "updated": "2026-12-16T09:41:34.311Z",
  "jobs": [
   {
    "id": "4d52fe6111ca",
@@ -25,32 +25,6 @@
    "level": "Design Director",
    "url": "https://job-boards.greenhouse.io/landor/jobs/8412325",
    "posted": "2026-12-08T15:33:51.000Z",
-   "firstSeen": "2026-12-13T09:12:54.443Z"
-  },
-  {
-   "id": "e12610103948",
-   "source": "landor",
-   "star": true,
-   "company": "Landor",
-   "title": "Design Director",
-   "location": "Singapore",
-   "contract": "Non précisé",
-   "level": "Design Director",
-   "url": "https://job-boards.greenhouse.io/landor/jobs/8348895",
-   "posted": "2026-11-03T06:15:09.000Z",
-   "firstSeen": "2026-12-13T09:12:54.443Z"
-  },
-  {
-   "id": "0de8d035a66e",
-   "source": "landor",
-   "star": true,
-   "company": "Landor",
-   "title": "Design Director (Beauty Focused Packaging)",
-   "location": "Mumbai",
-   "contract": "Non précisé",
-   "level": "Design Director",
-   "url": "https://job-boards.greenhouse.io/landor/jobs/8446211",
-   "posted": "2026-12-04T11:46:51.000Z",
    "firstSeen": "2026-12-13T09:12:54.443Z"
   },
   {
@@ -206,19 +180,6 @@
    "contract": "Non précisé",
    "level": "Design Director",
    "url": "https://raggededge.com/join/design-director",
-   "posted": "",
-   "firstSeen": "2026-12-13T09:12:54.443Z"
-  },
-  {
-   "id": "9bd08625d01d",
-   "source": "basedesign",
-   "star": true,
-   "company": "Base Design",
-   "title": "Brand Designer",
-   "location": "Saigon",
-   "contract": "CDI",
-   "level": "Non précisé",
-   "url": "https://www.basedesign.com/jobs/saigon",
    "posted": "",
    "firstSeen": "2026-12-13T09:12:54.443Z"
   },
