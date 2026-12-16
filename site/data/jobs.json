@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:41:34.311Z",
+ "updated": "2026-12-16T10:05:40.554Z",
  "jobs": [
   {
    "id": "4d52fe6111ca",
@@ -182,6 +182,97 @@
    "url": "https://raggededge.com/join/design-director",
    "posted": "",
    "firstSeen": "2026-12-13T09:12:54.443Z"
+  },
+  {
+   "id": "eb4f8a6efb42",
+   "source": "x-prophet",
+   "star": false,
+   "company": "Prophet",
+   "title": "Production Designer",
+   "location": "Chicago, Illinois, United States, New York, New York, United States",
+   "contract": "Non précisé",
+   "level": "Non précisé",
+   "url": "https://job-boards.greenhouse.io/prophet/jobs/4763143005",
+   "posted": "2026-12-11T19:53:29.000Z",
+   "firstSeen": "2026-12-16T10:05:40.554Z"
+  },
+  {
+   "id": "a738ed6d9cdc",
+   "source": "x-sid-lee",
+   "star": false,
+   "company": "Sid Lee",
+   "title": "Designer d'intérieur",
+   "location": "Montréal, Canada",
+   "contract": "Non précisé",
+   "level": "Non précisé",
+   "url": "https://sidlee.com/en/careers/job-listing/jobdetails",
+   "posted": "2026-11-23T18:24:04.000Z",
+   "firstSeen": "2026-12-16T10:05:40.554Z"
+  },
+  {
+   "id": "1834501e96e2",
+   "source": "x-meta-design",
+   "star": false,
+   "company": "Meta Design",
+   "title": "Designer",
+   "location": "",
+   "contract": "Non précisé",
+   "level": "Non précisé",
+   "url": "https://www.metadesign.com/en/careers/bei-designer2d",
+   "posted": "",
+   "firstSeen": "2026-12-16T10:05:40.554Z"
+  },
+  {
+   "id": "6c3c6d4a79bd",
+   "source": "x-meta-design",
+   "star": false,
+   "company": "Meta Design",
+   "title": "Freelance Designer",
+   "location": "",
+   "contract": "Freelance",
+   "level": "Non précisé",
+   "url": "https://www.metadesign.com/en/careers/bei-freelancedesigner",
+   "posted": "",
+   "firstSeen": "2026-12-16T10:05:40.554Z"
+  },
+  {
+   "id": "daabbb9737b9",
+   "source": "x-basic-agency",
+   "star": false,
+   "company": "Basic Agency",
+   "title": "Art Director (Brand Creative)",
+   "location": "Budapest",
+   "contract": "Non précisé",
+   "level": "DA",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8249168",
+   "posted": "2026-10-02T14:25:48.000Z",
+   "firstSeen": "2026-12-16T10:05:40.554Z"
+  },
+  {
+   "id": "b2d57ea8b01b",
+   "source": "x-basic-agency",
+   "star": false,
+   "company": "Basic Agency",
+   "title": "Design Director (6m FTC)",
+   "location": "Toronto",
+   "contract": "Non précisé",
+   "level": "Design Director",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8477732",
+   "posted": "2026-12-11T22:17:37.000Z",
+   "firstSeen": "2026-12-16T10:05:40.554Z"
+  },
+  {
+   "id": "183ef854f1ae",
+   "source": "x-anagrama",
+   "star": false,
+   "company": "Anagrama",
+   "title": "Graphic Designer",
+   "location": "",
+   "contract": "Non précisé",
+   "level": "Non précisé",
+   "url": "https://www.anagrama.com/careers/graphic-designer",
+   "posted": "",
+   "firstSeen": "2026-12-16T10:05:40.554Z"
   },
   {
    "id": "025e416c8469",

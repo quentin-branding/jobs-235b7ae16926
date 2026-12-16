@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:41:34.311Z",
+ "updated": "2026-12-16T10:05:40.554Z",
  "sources": {
   "landor": {
    "name": "Landor",
@@ -12,7 +12,7 @@
    "lastOk": "2026-12-16T09:12:54.443Z",
    "fetched": 70,
    "ms": 412,
-   "kept": 7
+   "kept": 5
   },
   "howhow": {
    "name": "How&How",
@@ -103,7 +103,7 @@
    "lastOk": "2026-12-16T09:12:54.443Z",
    "fetched": 2,
    "ms": 268,
-   "kept": 1
+   "kept": 0
   },
   "iyc": {
    "name": "If You Could Jobs",
@@ -233,6 +233,185 @@
    "note": "",
    "status": "unsupported",
    "error": "Le site renvoie vers Instagram, pas de page carrières"
+  },
+  "x-interbrand": {
+   "name": "Interbrand",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 15,
+   "ms": 1067,
+   "kept": 1
+  },
+  "x-prophet": {
+   "name": "Prophet",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 17,
+   "ms": 940,
+   "kept": 1
+  },
+  "x-ideo": {
+   "name": "IDEO",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 10,
+   "ms": 961,
+   "kept": 0
+  },
+  "x-code-and-theory": {
+   "name": "Code and Theory",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "error",
+   "error": "HTTP 429",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "kept": 0
+  },
+  "x-made-thought": {
+   "name": "Made Thought",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 7,
+   "ms": 816,
+   "kept": 0
+  },
+  "x-sid-lee": {
+   "name": "Sid Lee",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 20,
+   "ms": 1391,
+   "kept": 1
+  },
+  "x-metalab": {
+   "name": "Metalab",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 3,
+   "ms": 772,
+   "kept": 1
+  },
+  "x-meta-design": {
+   "name": "Meta Design",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 8,
+   "ms": 1803,
+   "kept": 2
+  },
+  "x-basic-agency": {
+   "name": "Basic Agency",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 190,
+   "ms": 779,
+   "kept": 4
+  },
+  "x-anagrama": {
+   "name": "Anagrama",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 4,
+   "ms": 1273,
+   "kept": 1
+  },
+  "x-brandpie": {
+   "name": "Brandpie",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 1,
+   "ms": 1272,
+   "kept": 0
+  },
+  "x-kontrapunkt": {
+   "name": "Kontrapunkt",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 1,
+   "ms": 1765,
+   "kept": 0
+  },
+  "x-lg2": {
+   "name": "Lg2",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 32,
+   "ms": 1562,
+   "kept": 1
+  },
+  "x-instrument": {
+   "name": "Instrument",
+   "type": "auto",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T10:05:40.554Z",
+   "lastOk": "2026-12-16T10:05:40.554Z",
+   "fetched": 2,
+   "ms": 1380,
+   "kept": 0
   }
  }
 }
