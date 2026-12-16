@@ -1,0 +1,5 @@
+# Studios à surveiller en plus de sources.json. Une ligne = un studio:
+#   Nom | adresse de la page carrières
+# Reconnus automatiquement: Greenhouse, Lever, Ashby, Teamtailor, et les sites sur mesure dont la liste d offres est dans le HTML (type Koto).
+# Exemple (retirer le #):
+# Monotype | https://boards.greenhouse.io/monotype

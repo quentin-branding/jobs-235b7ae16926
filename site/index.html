@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offres design</title>
+<meta name="claude:search" content="Agrégateur d offres d emploi en design (brand designer, graphic designer, directeur artistique). Liste filtrable et recherchable, avec statuts par offre et une vue de santé des sources. Style sobre et typographique, aussi sur mobile.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Offres<br>design</h1>
+  <p class="meta" id="updated">Chargement…</p>
+  <nav><button data-tab="jobs" class="on">Offres</button><button data-tab="health">Santé des sources</button></nav>
+</header>
+
+<main id="jobs">
+  <section class="controls">
+    <input id="q" type="search" placeholder="Rechercher (studio, poste, ville…)" aria-label="Recherche">
+    <select id="f-level" aria-label="Niveau"><option value="">Tous niveaux</option><option>Junior</option><option>Midweight</option><option>DA</option><option>Design Director</option><option>Non précisé</option></select>
+    <select id="f-contract" aria-label="Contrat"><option value="">Tous contrats</option><option>CDI</option><option>CDD</option><option>Freelance</option><option>Non précisé</option></select>
+    <select id="f-status" aria-label="Statut"><option value="">Statuts (hors ignorées)</option><option value="todo">À voir</option><option value="applied">Postulé</option><option value="ignored">Ignoré</option><option value="none">Sans statut</option></select>
+    <label><input id="f-new" type="checkbox"> Nouveau seulement</label>
+    <label><input id="f-remote" type="checkbox"> Remote</label>
+  </section>
+  <p class="meta" id="count"></p>
+  <div id="list"></div>
+</main>
+
+<main id="health" hidden></main>
+
+<footer class="meta">Statuts enregistrés dans ce navigateur uniquement. Sources: pages carrières des studios, If You Could Jobs, Creative Boom, Remotive, We Work Remotely, <a href="https://remoteok.com">Remote OK</a>.</footer>
+<script src="app.js"></script>
+</body>
+</html>

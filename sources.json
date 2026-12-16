@@ -1,0 +1,28 @@
+{
+  "_doc": "Une entrée = une source. type: greenhouse | teamtailor | html | board | none. star=true: mes studios, affichés en haut. everyHours: fréquence mini (défaut 1). Pour ajouter un studio: copier une ligne et changer les paramètres.",
+  "sources": [
+    {"id":"landor","name":"Landor","type":"greenhouse","board":"landor","star":true},
+    {"id":"howhow","name":"How&How","type":"teamtailor","slug":"howhowltd","star":true},
+    {"id":"koto","name":"Koto","type":"html","url":"https://koto.com/careers","hrefPrefix":"/careers/","star":true},
+    {"id":"dixonbaxi","name":"DixonBaxi","type":"html","url":"https://joinus.dixonbaxi.com/jobs","hrefPrefix":"/jobs/","star":true},
+    {"id":"further","name":"Further","type":"html","url":"https://www.further.group/careers","hrefPrefix":"/careers/","star":true,"note":"Design Studio redirige vers cette même page (groupe Further)"},
+    {"id":"raggededge","name":"Ragged Edge","type":"html","url":"https://raggededge.com/join","hrefPrefix":"/join/","star":true,"defaultLocation":"London"},
+    {"id":"portorocha","name":"Porto Rocha","type":"html","url":"https://www.portorocha.com/about","hrefPrefix":"/about/openings/","star":true},
+    {"id":"basedesign","name":"Base Design","type":"html","url":"https://www.basedesign.com/jobs","hrefPrefix":"/jobs/","star":true},
+
+    {"id":"iyc","name":"If You Could Jobs","type":"board","adapter":"ifyoucould"},
+    {"id":"creativeboom","name":"Creative Boom","type":"board","adapter":"creativeboom"},
+    {"id":"remotive","name":"Remotive","type":"board","adapter":"remotive","everyHours":6,"note":"L'API demande max. ~4 appels/jour"},
+    {"id":"wwr","name":"We Work Remotely","type":"board","adapter":"wwr"},
+    {"id":"remoteok","name":"Remote OK","type":"board","adapter":"remoteok","note":"Lien retour obligatoire (pied de page)"},
+
+    {"id":"pentagram","name":"Pentagram","type":"none","star":true,"reason":"Page carrières chargée par JavaScript, aucun flux public trouvé"},
+    {"id":"mother","name":"Mother Design","type":"none","star":true,"reason":"/careers renvoie une page d'erreur"},
+    {"id":"wolffolins","name":"Wolff Olins","type":"none","star":true,"reason":"Pas d'offres publiées, seulement talent@wolffolins.com"},
+    {"id":"fiasco","name":"Fiasco","type":"none","star":true,"reason":"Aucune page carrières ni flux trouvés"},
+    {"id":"order","name":"Order","type":"none","star":true,"reason":"Aucune page carrières ni flux trouvés"},
+    {"id":"carrenoir","name":"Carré Noir","type":"none","star":true,"reason":"Aucune page carrières ni flux trouvés"},
+    {"id":"collins","name":"Collins","type":"none","star":true,"reason":"Aucune page carrières ni flux trouvés (wearecollins.com)"},
+    {"id":"toogallus","name":"TooGallus","type":"none","star":true,"reason":"Le site renvoie vers Instagram, pas de page carrières"}
+  ]
+}

@@ -1,0 +1,24 @@
+name: Mise à jour des offres
+on:
+  schedule: [{ cron: '7 * * * *' }]   # toutes les heures
+  workflow_dispatch: {}                # bouton "Run workflow" pour lancer à la main
+concurrency: { group: update, cancel-in-progress: false }
+permissions: { contents: write, pages: write, id-token: write }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/collect.mjs
+      - name: Sauvegarder les données (historique des dates)
+        run: |
+          git config user.name "jobs-bot" && git config user.email "bot@users.noreply.github.com"
+          git add site/data && (git diff --cached --quiet || git commit -m "data: mise à jour" && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,238 @@
+{
+ "updated": "2026-12-16T09:17:52.836Z",
+ "sources": {
+  "landor": {
+   "name": "Landor",
+   "type": "greenhouse",
+   "star": true,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 70,
+   "ms": 412,
+   "kept": 11
+  },
+  "howhow": {
+   "name": "How&How",
+   "type": "teamtailor",
+   "star": true,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 6,
+   "ms": 328,
+   "kept": 0
+  },
+  "koto": {
+   "name": "Koto",
+   "type": "html",
+   "star": true,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 24,
+   "ms": 368,
+   "kept": 4
+  },
+  "dixonbaxi": {
+   "name": "DixonBaxi",
+   "type": "html",
+   "star": true,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 2,
+   "ms": 269,
+   "kept": 1
+  },
+  "further": {
+   "name": "Further",
+   "type": "html",
+   "star": true,
+   "note": "Design Studio redirige vers cette même page (groupe Further)",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 7,
+   "ms": 280,
+   "kept": 2
+  },
+  "raggededge": {
+   "name": "Ragged Edge",
+   "type": "html",
+   "star": true,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 11,
+   "ms": 324,
+   "kept": 2
+  },
+  "portorocha": {
+   "name": "Porto Rocha",
+   "type": "html",
+   "star": true,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 3,
+   "ms": 282,
+   "kept": 0
+  },
+  "basedesign": {
+   "name": "Base Design",
+   "type": "html",
+   "star": true,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 2,
+   "ms": 268,
+   "kept": 1
+  },
+  "iyc": {
+   "name": "If You Could Jobs",
+   "type": "board",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 63,
+   "ms": 373,
+   "kept": 12
+  },
+  "creativeboom": {
+   "name": "Creative Boom",
+   "type": "board",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 20,
+   "ms": 327,
+   "kept": 6
+  },
+  "remotive": {
+   "name": "Remotive",
+   "type": "board",
+   "star": false,
+   "note": "L'API demande max. ~4 appels/jour",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 11,
+   "ms": 295,
+   "kept": 0
+  },
+  "wwr": {
+   "name": "We Work Remotely",
+   "type": "board",
+   "star": false,
+   "note": "",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 48,
+   "ms": 332,
+   "kept": 1
+  },
+  "remoteok": {
+   "name": "Remote OK",
+   "type": "board",
+   "star": false,
+   "note": "Lien retour obligatoire (pied de page)",
+   "status": "ok",
+   "error": "",
+   "lastFetch": "2026-12-16T09:12:54.443Z",
+   "lastOk": "2026-12-16T09:12:54.443Z",
+   "fetched": 100,
+   "ms": 968,
+   "kept": 1
+  },
+  "pentagram": {
+   "name": "Pentagram",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Page carrières chargée par JavaScript, aucun flux public trouvé"
+  },
+  "mother": {
+   "name": "Mother Design",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "/careers renvoie une page d'erreur"
+  },
+  "wolffolins": {
+   "name": "Wolff Olins",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Pas d'offres publiées, seulement talent@wolffolins.com"
+  },
+  "fiasco": {
+   "name": "Fiasco",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières ni flux trouvés"
+  },
+  "order": {
+   "name": "Order",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières ni flux trouvés"
+  },
+  "carrenoir": {
+   "name": "Carré Noir",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières ni flux trouvés"
+  },
+  "collins": {
+   "name": "Collins",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Aucune page carrières ni flux trouvés (wearecollins.com)"
+  },
+  "toogallus": {
+   "name": "TooGallus",
+   "type": "none",
+   "star": true,
+   "note": "",
+   "status": "unsupported",
+   "error": "Le site renvoie vers Instagram, pas de page carrières"
+  }
+ }
+}
